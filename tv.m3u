@@ -170,10 +170,10 @@ https://airtel.rkdyiptv.workers.dev/live/409.m3u8
 http://power8kse.xyz/s5b6tb5b8/c6a783a669/440403
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Disney Channel
-http://190.93.224.42/DISNEY-JR/index.m3u8
+http://185.227.34.179:8080/disney-xd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Hungama kinds 
-https://raw.githubusercontent.com/IPTVFlixBD/OopsTv/refs/heads/main/asia/1097664.m3u8
+https://server.zillarbarta.com/zbcatun/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Disney Sony Yay!
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
