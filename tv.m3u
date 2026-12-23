@@ -110,22 +110,22 @@ https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/8540.ts
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/SONY_AATH.png",Sony Aath
-https://stream.ottplus.live/live/sony_aath_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/colors-bangla-cinema.png",Colors Bangla Cinema
-http://103.172.29.30:9991/stream/channelid/14180834?profile=mobarok/fllusonic
+#EXTINF:-1 tvg-logo="http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts",Colors Bangla
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Zee Bangla Sonar
-https://stream.ottplus.live/live/zee_bangla_cinema_abr/live/zee_bangla_cinema_720/chunks.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/04/Jalsha_Movies_HD.png",star jhalsha movies
-https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",AKASH AATH IN
-http://103.159.180.34:5001/live/698.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/aakaash-aath.png",AKASH AATH IN
+https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Channel 1 NEWS
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_1544964341f4ed337430057b9634b1ad_playmist_khushboo_400x400.jpg",Khushboo Bangla 
+https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",DESHI TV
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
@@ -139,8 +139,8 @@ http://premiumtvs.space:80/live/PeH5kPWFfG/infamous7funny/433.ts
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Ayna TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Enter10Bangla
-https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-tv-af0df4f34c.png",Shananda
+http://115.187.41.216:8080/sanandatv.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",ATN BANGLA UK
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
@@ -158,18 +158,18 @@ http://103.159.180.34:5001/live/1669.m3u8
 http://103.182.83.246/hls/snbcinema.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Colors HD
-https://airtel.rkdyiptv.workers.dev/live/415.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",StarPlus HD
 https://airtel.rkdyiptv.workers.dev/live/409.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",COLORS INFINITY HD
-http://power8kse.xyz/s5b6tb5b8/c6a783a669/440403
+http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Disney Channel
 http://185.227.34.179:8080/disney-xd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Hungama kinds 
+#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Hungama kids 
 https://server.zillarbarta.com/zbcatun/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Disney Sony Yay!
@@ -197,10 +197,10 @@ http://fastshare1.com:8080//live/25711345/late8airline/20622.ts
 https://yowaimo.in/Sflex-ArtlPVT0719/SET_HD.m3u8
 
 #EXTINF:-1 tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/dhome/posters/ea93cb6a-cb48-4841-99d2-8d2cfd835b63.jpg",Sony SAB HD
-https://troopinvariably.com/37/d7/1a/37d71a290dde379f3d1016fe3009fb4b.js
+https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 
 #EXTINF:-1 tvg-logo="https://sonypicturesnetworks.com/images/logos/SONY%20PAL.png",Sony Pal
-http://live.balajibroadband.com:3500/live/474.m3u8
+http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",SONY KAL
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
@@ -214,11 +214,11 @@ http://live.balajibroadband.com:3500/live/3418.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Sony WAH
 https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Sony Max 2
-http://live.balajibroadband.com:3500/live/3418.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Sony Max 
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp",Sony MAX HD
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/151.ts
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Goldmines Movies
 https://cdn-2.pishow.tv/live/1461/master.m3u8
@@ -247,8 +247,8 @@ http://czrb8vng.ottclub.xyz/iptv/AHMQNVLWUTM5PW/6586/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Sangeet Bangla
 http://103.175.73.12:8080/live/379/379_0.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",SAB ENTERTAINMENT
-https://s1.ideationtec.live/SAB_Entertainment/SAB_Entertainment.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-entertainment-tv.png",SAB ENTERTAINMENT
+https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",DISCOVERY PAKISTAN
 https://s3.ideationtec.live/Discover_Pakistan/Discover_Pakistan.m3u8
