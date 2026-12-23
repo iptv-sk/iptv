@@ -176,7 +176,7 @@ https://server.zillarbarta.com/zbcatun/video.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",CARTOON NETWORK
-https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Pogo
 https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
