@@ -167,7 +167,7 @@ https://airtel.rkdyiptv.workers.dev/live/409.m3u8
 http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Disney Channel
-http://185.227.34.179:8080/disney-xd/index.m3u8
+http://vca.easy747.com:80/live/0578694/1295K6K/117791.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Hungama kids 
 https://server.zillarbarta.com/zbcatun/video.m3u8
