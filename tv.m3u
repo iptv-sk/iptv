@@ -100,7 +100,6 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/%E0%A6%9C%E0%A6%BF_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.svg",ZEE BANGLA HD
-http://cdn.pishow.tv/live/1536/master.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 http://103.165.93.31:8095/zeeBangla/index.m3u8
 
@@ -113,10 +112,10 @@ http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/8540.ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/SONY_AATH.png",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 
-#EXTINF:-1 tvg-logo="http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts",Colors Bangla
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7f/Colors_Bangla_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Colors Bangla
 http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Zee Bangla Sonar
+#EXTINF:-1 tvg-logo="https://banner2.cleanpng.com/20190112/iiu/kisspng-zee-bangla-cinema-logo-zee-cinema-bengali-language-1713905169474.webp",Zee Bangla Sonar
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/04/Jalsha_Movies_HD.png",star jhalsha movies
