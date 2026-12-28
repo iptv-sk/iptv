@@ -1,12 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hvpyuek.png",B TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/Bangladesh_Television_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",B TV
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jkouxLg.png",সংসদ বাংলাদেশ
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a6/Sangsad_Television_Emblem.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",সংসদ বাংলাদেশ
 http://livetv.akr4m.com:8080/bdtv/restrem/32.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/475qK5T.png",মাই টিভি
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8b/Logo_of_My_TV_%28Bangladesh%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",মাই টিভি
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",Channel I
@@ -156,10 +156,10 @@ http://103.159.180.34:5001/live/1669.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",SNB CINEMA
 http://103.182.83.246/hls/snbcinema.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Zee TV 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/Zee_TV_2025.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Zee TV 
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281277.ts
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Star Bharat
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a7/Star_Bharat_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Star Bharat
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281284.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",COLORS INFINITY HD
@@ -168,7 +168,7 @@ http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png",Disney Channel
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281356.ts
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/HUNGAMA KIDS.png",Hungama kids 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Hungama_TV.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original INDIA/HUNGAMA KIDS.png",Hungama kids 
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281336.ts
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-yay.png",Sony Yay!
@@ -204,7 +204,7 @@ http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",SONY KAL
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Star Gold
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/55/Star_Gold_2020.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Star Gold
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281281.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Zee action 
