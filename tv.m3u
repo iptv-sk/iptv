@@ -101,7 +101,6 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/%E0%A6%9C%E0%A6%BF_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.svg",ZEE BANGLA HD
 http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281671.ts
-http://103.165.93.31:8095/zeeBangla/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png",Enter10 Bangla
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
@@ -128,7 +127,7 @@ https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
 https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",DESHI TV
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+http://line.lion-8k-premium.xyz:80/live/277fa900/265f66c5/281679.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Movie Bang
 http://alvetv.com/moviebanglatv/8080/index.m3u8
