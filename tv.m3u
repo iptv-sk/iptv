@@ -230,7 +230,7 @@ http://103.157.248.140:8000/play/a00b/index.m3u8
 http://103.157.248.140:8000/play/a01i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Star Gold 2 HD
-https://yowaimo.in/Sflex-ArtlPVT0719/STAR_GOLD_2_HD.m3u8
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:B1:06:1C&stream=671571&extension=ts&play_token=aPzcXoLNBN
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Star Gold HD
 http://103.157.248.140:8000/play/a00d/index.m3u8
