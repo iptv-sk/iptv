@@ -37,7 +37,7 @@ https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186895850.png",News 24 BD
-https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/news_24_hd_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770189826301.png",Star News
 https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
@@ -49,7 +49,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1773680325498.png",Maasranga TV
-https://mtv.sunplex.live/MAASRANGA/index.m3u8
+https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770188008067.png",Channel 9 HD
 https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
@@ -89,6 +89,9 @@ https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d9/Ekushey_Television_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",ETV
 https://tvsen6.aynaott.com/y4mEVZNAfgjhhdf45/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nagorik-90b5d16aaf7a36bb4df6.png",Nagorik TV
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
 
 #EXTINF:-1 tvg-logo="https://cdn.brandfetch.io/id7Bbbn5Kv/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1781737266470",DESH TV 
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
