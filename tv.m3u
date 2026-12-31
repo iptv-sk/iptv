@@ -244,10 +244,10 @@ http://119.156.228.231:9983/stream/channelid/2119636855
 http://103.157.248.140:8000/play/a01s/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",COLORS RISHTEY
-http://czrb8vng.ottclub.xyz/iptv/AHMQNVLWUTM5PW/6586/index.m3u8
+http://restream.oled-ott.net:80/play/live.php?stream=372986.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png",Sangeet Bangla
-http://103.175.73.12:8080/live/379/379_0.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-entertainment-tv.png",SAB ENTERTAINMENT
 https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
